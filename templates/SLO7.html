@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Prediction</title>
+</head>
+<body>
+    <h1>Will you attend class tomorrow?</h1>
+    <form action="/predict" method="post">
+
+        <!-- Age Bin -->
+        Age Bin:
+        <select name="age_bin">
+            <option value="16-18">16-18</option>
+            <option value="19-20">19-20</option>
+            <option value="21-22">21-22</option>
+            <option value="23-24">23-24</option>
+            <option value="25-26">25-26</option>
+        </select><br>
+
+        <!-- Course -->
+        Course:
+        <select name="course">
+            <option value="pharmacy">Pharmacy</option>
+            <option value="b.sc">B.Sc</option>
+            <option value="b.tech">B.Tech</option>
+            <option value="bca">BCA</option>
+            <option value="nursing">Nursing</option>
+            <option value="b.com">B.Com</option>
+            <option value="diploma">Diploma</option>
+        </select><br>
+
+        <!-- Year -->
+        Year:
+        <select name="year">
+            <option value="1st year">1st year</option>
+            <option value="2nd year">2nd year</option>
+            <option value="3rd year">3rd year</option>
+            <option value="4th year">4th year</option>
+        </select><br>
+
+        <!-- Internet Access -->
+        Internet Access:
+        <select name="internet_access">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select><br>
+
+        <!-- Hostel Resident -->
+        Hostel Resident:
+        <select name="hostel_resident">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+        </select><br>
+
+        <!-- Class Type -->
+        Class Type:
+        <select name="class_type">
+            <option value="online">Online</option>
+            <option value="offline">Offline</option>
+        </select><br>
+
+        <!-- Weather -->
+        Weather:
+        <select name="weather">
+            <option value="sunny">Sunny</option>
+            <option value="cloudy">Cloudy</option>
+            <option value="rainy">Rainy</option>
+            <option value="hot">Hot</option>
+        </select><br>
+
+        <!-- Study Hours Bin -->
+        Study Hours:
+        <select name="study_hours_bin">
+            <option value="0-2">0-2</option>
+            <option value="2-4">2-4</option>
+            <option value="4-6">4-6</option>
+            <option value="6-8">6-8</option>
+            <option value="8-10">8-10</option>
+        </select><br>
+
+        <!-- Sleep Hours Bin -->
+        Sleep Hours:
+        <select name="sleep_hours_bin">
+            <option value="0-4">0-4</option>
+            <option value="4-6">4-6</option>
+            <option value="6-8">6-8</option>
+            <option value="8-10">8-10</option>
+            <option value="10-12">10-12</option>
+        </select><br>
+
+        <!-- Travel Time Bin -->
+        Travel Time:
+        <select name="travel_time_bin">
+            <option value="0-15">0-15 min</option>
+            <option value="15-30">15-30 min</option>
+            <option value="30-45">30-45 min</option>
+            <option value="45-60">45-60 min</option>
+            <option value="60+">60+ min</option>
+        </select><br><br>
+
+        <input type="submit" value="Predict Attendance">
+    </form>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pass or Fail?</title>
+</head>
+<body>
+
+<h1>Student Performance Prediction</h1>
+<p>Will you pass your exam? Let's find out! 
+</p>
+<form action="/student_performance" method="post">
+    <p>
+        <label for="age">Enter your age: </label>
+        <select id="age" name="age">
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20">20</option>
+            <option value="21">21</option>
+            <option value="22">22</option>
+            <option value="23">23</option>
+            <option value="24">24</option>
+        </select>
+    </p>
+    <p>
+        <label for="study_hours_per_day">Hours spent studying: </label>
+        <input name="study_hours_per_day" id="study_hours_per_day" type="number"></p>
+    <p>
+        <label for="social_media_hours">Hours spent on social media: </label>
+        <input name="social_media_hours" id="social_media_hours" type="number"></p>
+    <p>
+        <label for="netflix_hours">Hours spent on netflix: </label>
+        <input name="netflix_hours" id="netflix_hours" type="number"></p>
+    <p>
+        <label for="part_time_job">Part-time Job</label>
+        <input type="checkbox" id="part_time_job" name="part_tiome_job"></p>
+    <p>
+        <label for="attendance_percentage">Hours spent attending class: </label>
+        <input name="attendance_percentage" id="attendance_percentage" type="number"></p>
+    <p>
+        <label for="sleep_hours">Hours spent sleeping: </label>
+        <input name="sleep_hours" id="sleep_hours" type="number"></p>
+    <p>
+        <label for="extracurricular_participation">Extracurricular</label>
+        <input type="checkbox" id="extracurricular_participation" name="extracurricular_participation"></p>
+    <p>
+        <label for="gender">Enter your Gender: </label>
+        <select id="gender" name="gender">
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+            <option value="Other">Other</option>
+        </select>
+    </p>
+    
+    <button type="submit">Deliver Verdict</button>
+</form>
+<a href="/">Back to Home</a>
+</body>
+</html>

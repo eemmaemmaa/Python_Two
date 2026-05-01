@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Prediction result</title>
+</head>
+<body>
+  <h1>Prediction Result</h1>
+
+  {% if error %}
+    <p style="color:red">{{ error }}</p>
+  {% else %}
+    <p><strong>Input measurements:</strong></p>
+    <ul>
+      <li>Sepal length: {{ inputs.sepal_length }}</li>
+      <li>Sepal width:  {{ inputs.sepal_width }}</li>
+      <li>Petal length: {{ inputs.petal_length }}</li>
+      <li>Petal width:  {{ inputs.petal_width }}</li>
+    </ul>
+
+    <p><strong>Predicted species:</strong> {{ prediction }}</p>
+    <p><strong>Confidence:</strong> {{ confidence }}</p>
+
+    <h3>Probabilities</h3>
+    <ul>
+      {% for k,v in probs.items() %}
+        <li>{{ k }}: {{ v }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+  <p><a href="/">Try another</a></p>
+</body>
+</html>

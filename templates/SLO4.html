@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Percent Chance of Lung Cancer</title>
+</head>
+<body>
+
+<h1>Lung Cancer Prediction</h1>
+<p>Check against common symptons to find the likelihood you might have lung cancer. 
+</p>
+<form action="/submit_new_cancer_profile" method="post">
+        <label for="AGE">Age: </label>
+        <input type="number" id="AGE" name="AGE"></p>
+    <p>
+        <label for="SMOKING">Smoker?</label>
+        <input type="checkbox" id="SMOKING" name="SMOKING" value="TEST"></p>
+    <p>
+        <label for="YELLOW_FINGERS">Yellowing Fingers?</label>
+        <input type="checkbox" id="YELLOW_FINGERS" name="YELLOW_FINGERS" value="YELLOW_FINGERS"></p>
+    <p>
+        <label for="ANXIETY">Anxiety?</label>
+        <input type="checkbox" id="ANXIETY" name="ANXIETY" value="ANXIETY"></p>
+    <p>
+        <label for="PEER_PRESSURE">Peer Pressure?</label>
+        <input type="checkbox" id="PEER_PRESSURE" name="PEER_PRESSURE" value="PEER_PRESSURE"></p>
+    <p>
+        <label for="CHRONIC_DISEASE">Chronic Disease?</label>
+        <input type="checkbox" id="CHRONIC_DISEASE" name="CHRONIC_DISEASE" value="CHRONIC_DISEASE"></p>
+    <p>
+        <label for="FATIGUE">Fatigued?</label>
+        <input type="checkbox" id="FATIGUED" name="FATIGUE" value="FATIGUE"></p> 
+    <p>
+        <label for="ALLERGY">Allergy?</label>
+        <input type="checkbox" id="ALLERGY" name="ALLERGY" value="ALLERGY"></p>
+    <p>
+        <label for="WHEEZING">Wheezing?</label>
+        <input type="checkbox" id="WHEEZING" name="WHEEZING" value="WHEEZING"></p>
+    <p>
+        <label for="ALCOHOL_CONSUMING">Do you consume alcohol?</label>
+        <input type="checkbox" id="ALCOHOL_CONSUMING" name="ALCOHOL_CONSUMING" value="ALCOHOL_CONSUMING"></p>
+    <p>
+        <label for="COUGHING">Coughing?</label>
+        <input type="checkbox" id="COUGHING" name="COUGHING" value="COUGHING"></p>
+    <p>
+        <label for="SHORTNESS_OF_BREATH">Shortness of Breath?</label>
+        <input type="checkbox" id="SHORTNESS_OF_BREATH" name="SHORTNESS_OF_BREATH" value="SHORTNESS_OF_BREATH"></p>
+    <p>
+        <label for="SWALLOWING_DIFFICULTY">Difficulty Swallowing?</label>
+        <input type="checkbox" id="SWALLOWING_DIFFICULTY" name="SWALLOWING_DIFFICULTY" value="SWALLOWING_DIFFICULTY"></p>
+    <p>
+        <label for="CHEST_PAIN">Chest Pain?</label>
+        <input type="checkbox" id="CHEST_PAIN" name="CHEST_PAIN" value="CHEST_PAIN"></p>
+    <p>
+        <label for="GENDER_F">Female</label>
+        <input type="radio" id="GENDER_F" name="gender" value="GENDER_F"></p>
+    <p>
+        <label for="GENDER_M">Male</label>
+        <input type="radio" id=GENDER_M" name="gender" value="GENDER_M"></p>
+
+    <button type="submit">Deliver Verdict</button>
+</form>
+<a href="/">Back to Home</a>
+</body>
+</html>

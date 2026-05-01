@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1> Stock_Calc </h1>
+<p>This is to help you predict your company's final stock price for tomorrow.
+    Simply add in today's high, low, change, and last for your company and this will 
+    predict tomorrows!
+</p>
+<form action="/calculate" method="post">
+    <p>
+        <label for="todayHigh">High: </label>
+        <input name="todayHigh" id="todayHigh" type="float"></p>
+    <p>
+        <label for="todayLow">Low: </label>
+        <input name="todayLow" id="todayLow" type="float"></p>
+    <p>
+        <label for="todayChange">Change: </label>
+        <input name="todayChange" id="todayChange" type="float"></p>
+    <p>
+        <label for="todayLast">Last: </label>
+        <input name="todayLast" id="todayLast" type="float"></p>
+    <button type="submit">Calculate</button>
+</form>
+<a href="/">Back to Home</a>
+</body>
+</html>

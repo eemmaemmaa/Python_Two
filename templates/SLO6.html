@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Accident Map</title>
+    <style>
+        #map {
+            height: 90vh;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <h1>Traffic Accident Hotspots</h1>
+    <div id="map"></div>
+
+    <!-- Google Maps JS API -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBBIOLmv5SYevHRvOz4HKhqPLHKwEV1xFU"></script>
+    <script>
+        let map;
+
+        // Initialize the map
+        function initMap() {
+            map = new google.maps.Map(document.getElementById('map'), {
+                center: {lat: 39.5, lng: -98.35}, // center of the US
+                zoom: 4
+            });
+
+            // Fetch the accident data
+            fetch("/data")
+                .then(response => response.json())
+                .then(data => {
+                    data.forEach(accident => {
+                        const lat = accident.lat_bin; // or whatever your JSON uses
+                        const lng = accident.lon_bin;
+                        const highRisk = accident.high_risk;
+
+                        const marker = new google.maps.Marker({
+                            position: {lat: lat, lng: lng},
+                            map: map,
+                            title: "Crash Count: " + accident.crash_count,
+                            icon: highRisk ? "http://maps.google.com/mapfiles/ms/icons/red-dot.png" :
+                                             "http://maps.google.com/mapfiles/ms/icons/green-dot.png"
+                        });
+                    });
+                });
+        }
+
+        window.onload = initMap;
+    </script>
+</body>
+</html>
